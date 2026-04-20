@@ -1,4 +1,4 @@
-# fastapi-observe
+# 🚀 FastAPI Observability with Prometheus & Grafana
 
 Small FastAPI app that exposes **custom Prometheus metrics** and ships with a ready-to-run **Prometheus + Grafana** stack via Docker Compose.
 
